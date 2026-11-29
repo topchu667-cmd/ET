@@ -1,0 +1,6 @@
+{
+  "name": "VoltLab Studio",
+  "description": "Interactive browser-based Electronics and Arduino Circuit Simulator with live simulation, breadboard snapping, and C++ Serial Monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
